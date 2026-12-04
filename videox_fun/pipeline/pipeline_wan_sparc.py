@@ -211,7 +211,7 @@ class WanSPARCPipeline(WanFunInpaintPipeline):
             with self.progress_bar(total=len(timesteps)) as progress_bar:
                 for i, t in enumerate(timesteps):
                     self.transformer.current_steps = i
-                    if use_denoise_history:
+                    if use_denoise_history: # ! optional
                         sigma = self.scheduler.sigmas[i].to(device=device, dtype=torch.float32)
                         latents[:, :, :num_history] = (
                             (1.0 - sigma) * history_latents.float() + sigma * history_noise.float()

@@ -55,7 +55,7 @@
 
 We provide the inference pipeline for SPARC, built on [Wan2.1-I2V-14B-480P](https://huggingface.co/Wan-AI/Wan2.1-I2V-14B-480P), with the following checkpoints on [Hugging Face](https://huggingface.co/YZsZY/SPARC):
 
-- `self_attn.safetensors`: finetuned self-attention weights for geometry-guided sparse attention.
+- `self_attn.safetensors`: finetuned self-attention weights for our pruned sparse attention.
 - `dmd_lora.safetensors`: a LoRA checkpoint for 4-step DMD inference.
 
 ## 🔬 Method overview
@@ -138,6 +138,7 @@ Organize each scene following `data/demo`:
 <prompt of chunk 2>
 ...
 ```
+**Note that** the scale of camera trajectory in `poses.npy` should be aligned with the [MoGe](https://github.com/microsoft/MoGe) depth predicted from `image.png`.
 
 ## 📄 License
 

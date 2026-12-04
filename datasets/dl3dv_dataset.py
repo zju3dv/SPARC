@@ -74,5 +74,5 @@ if __name__ == "__main__":
     print(len(dataset))
     sample = dataset[0]
 
-    import ipdb; ipdb.set_trace()
+    # import ipdb; ipdb.set_trace()
     [print(key, sample[key].shape) if isinstance(sample[key], torch.Tensor) else print(key, sample[key]) for key in sample.keys()]

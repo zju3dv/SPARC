@@ -12,19 +12,14 @@ logs
 log
 screenshots
 
-# !videox_fun/data
 extra_modules
 *weight*
 output*
-
-# videox_fun
-!videox_fun/data
 
 tensorboard_3d
 
 *.ply
 *.obj
-*.mp4
 *.glb
 
 *.ckpt
@@ -32,6 +27,7 @@ tensorboard_3d
 *.pt
 *.so
 tmp*
+*.mp4
 
 debug_utils/*
 test_one_step_denoising/*
