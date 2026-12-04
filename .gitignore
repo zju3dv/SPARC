@@ -52,8 +52,6 @@ Paper-Writing/*
 
 smoke
 .tj_runs
-*.png
-!assets/*.png
 *.pdf
 
 !reference_results
