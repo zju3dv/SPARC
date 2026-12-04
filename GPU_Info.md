@@ -1,0 +1,3 @@
+taiji_client exec G085_aigc_3DGS_Zesong_Inference-1203_011018-LQ_ieg_TechCenter_O_TJ-GPU_4 8b1d89fea23512e201a237bc60000384 bash
+
+taiji_client exec G085_aigc_3DGS_Zesong_Inference-1203_093554-LQ_ieg_TechCenter_O_TJ-GPU_8 8b1d8992a235134b01a2398b40440553 bash
