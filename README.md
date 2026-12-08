@@ -48,7 +48,7 @@
 
 ## 📰 News
 
-- **[2026-12-xx]** Release inference code and [model weights](https://huggingface.co/YZsZY/SPARC). 🔥
+- **[2026-12-08]** Release inference code and [model weights](https://huggingface.co/YZsZY/SPARC). 🔥
 - **[2026-11-25]** Release project page and arxiv paper. 🌏
 
 ## ✨ Overview
